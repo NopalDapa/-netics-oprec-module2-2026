@@ -72,7 +72,7 @@ This repository contains a Wazuh-based monitoring and alerting setup for a manag
   https://eugenio-chaves.github.io/blog/2022/creating-a-custom-wazuh-integration/
 
 - Main Documentation  
-  https://docs.google.com/document/d/12N_0iQ_xChNwMC0IzZM8Z_yupqS8fv8rpigaEtzCpg/edit?usp=sharing
+  https://docs.google.com/document/d/12N_0iQ_xChNwMC0IzZM8Z_yqupqS8fv8rpigaEtzCpg/edit?usp=sharing
 
 - ChatGPT Conversation Reference  
   https://chatgpt.com/share/69d51a89-b558-8322-ab28-32331c87d1ee
